@@ -1,0 +1,53 @@
+{
+    "883975715287089203": [
+        {
+            "url": "https://www.youtube.com/watch?v=fe6dnq_VxX4",
+            "title": "LEHE | ليحي",
+            "artist": "majedalesa | ماجد العيسى",
+            "duration_raw": 185,
+            "duration": "3:05"
+        },
+        {
+            "url": "https://www.youtube.com/watch?v=DLCDpzA29I0",
+            "title": "حالك | Halik",
+            "artist": "majedalesa | ماجد العيسى",
+            "duration_raw": 203,
+            "duration": "3:23",
+            "thumbnail": "https://i.ytimg.com/vi/DLCDpzA29I0/maxresdefault.jpg"
+        },
+        {
+            "url": "https://www.youtube.com/watch?v=wIfjZo9YynU",
+            "title": "ذكرى - الين اليوم | ألبوم قالها",
+            "artist": "Funoon Al Jazeera | فنون الجزيرة",
+            "duration_raw": 337,
+            "duration": "5:37",
+            "thumbnail": "https://i.ytimg.com/vi/wIfjZo9YynU/maxresdefault.jpg"
+        },
+        {
+            "url": "https://www.youtube.com/watch?v=3ln1n8pY6es",
+            "title": "الظروف - أصيل هميم ( حصرياً ) 2020",
+            "artist": "SoloFM",
+            "duration_raw": 366,
+            "duration": "6:06",
+            "thumbnail": "https://i.ytimg.com/vi/3ln1n8pY6es/maxresdefault.jpg"
+        },
+        {
+            "url": "https://www.youtube.com/watch?v=Y7EEHMAnkXQ",
+            "title": "احمد المصلاوي   اخيراً قالها  فيديو كليب حصري",
+            "artist": "Ahmed Al Maslawi | أحمد المصلاوي",
+            "duration_raw": 257,
+            "duration": "4:17",
+            "thumbnail": "https://i.ytimg.com/vi/Y7EEHMAnkXQ/maxresdefault.jpg"
+        }
+    ],
+    "760466317165199391": [
+        {
+            "url": "https://www.youtube.com/watch?v=NZS3MPAHws4",
+            "title": "تل قلبي - فالح الطوق | (حصرياً) 2022",
+            "artist": "فالح الطوق Faleh Altouq I",
+            "duration_raw": 183,
+            "duration": "3:03",
+            "thumbnail": "https://i.ytimg.com/vi/NZS3MPAHws4/maxresdefault.jpg"
+        }
+    ]
+}
